@@ -1,20 +1,25 @@
 {
-  "name": "back-end",
-  "private": true,
+  "name": "@saas/api",
+  "version": "1.0.0",
   "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo run dev",
-    "lint": "turbo run lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "check-types": "turbo run check-types"
+    "dev": "tsx watch src/http/server.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "9.0.1",
+    "bcryptjs": "^3.0.3",
+    "fastify-type-provider-zod": "1.1.9"
   },
   "devDependencies": {
-    "prettier": "^3.6.2",
-    "turbo": "^2.6.1",
-    "typescript": "5.9.2"
-  },
-  "packageManager": "pnpm@9.0.0",
-  "engines": {
-    "node": ">=18"
+    "@prisma/client": "^6.19.0",
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@tsconfig/node24": "^24.0.3",
+    "@types/bcryptjs": "^3.0.0",
+    "@types/node": "20.12.5",
+    "prisma": "^6.19.0",
+    "tsconfig-paths": "^4.2.0",
+    "tsx": "4.7.2",
+    "zod": "3.25.76",
+    "zod-to-json-schema": "3.23.0"
   }
 }

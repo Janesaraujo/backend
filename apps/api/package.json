@@ -1,0 +1,16 @@
+{
+  "name": "@saas/api/tsconfig/node.json",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx --watch -r tsconfig-paths/register src/http/server.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "11.1.0",
+    "bcryptjs": "^3.0.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6"
+  }
+}
